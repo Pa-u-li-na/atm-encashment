@@ -1,0 +1,73 @@
+{
+  "method": "hist_gradient_boosting",
+  "target": "in",
+  "metric": "val_wape",
+  "trials": [
+    {
+      "params": {
+        "max_iter": 300,
+        "learning_rate": 0.08,
+        "max_depth": 7,
+        "l2_regularization": 1.0
+      },
+      "train": {
+        "mae": 11210.0,
+        "rmse": 16967.0,
+        "wape": 24.67,
+        "under_pct": 43.42,
+        "over_pct": 56.58,
+        "n": 147583
+      },
+      "val": {
+        "mae": 12390.0,
+        "rmse": 18013.0,
+        "wape": 29.66,
+        "under_pct": 29.05,
+        "over_pct": 70.95,
+        "n": 36477
+      },
+      "test": {
+        "mae": 14747.0,
+        "rmse": 22769.0,
+        "wape": 26.59,
+        "under_pct": 44.35,
+        "over_pct": 55.65,
+        "n": 91500
+      },
+      "rec7_val_wape": 38.74
+    },
+    {
+      "params": {
+        "max_iter": 400,
+        "learning_rate": 0.04,
+        "max_depth": 6,
+        "l2_regularization": 5.0
+      },
+      "train": {
+        "mae": 11196.0,
+        "rmse": 16979.0,
+        "wape": 24.64,
+        "under_pct": 43.49,
+        "over_pct": 56.51,
+        "n": 147583
+      },
+      "val": {
+        "mae": 12283.0,
+        "rmse": 17946.0,
+        "wape": 29.4,
+        "under_pct": 29.65,
+        "over_pct": 70.35,
+        "n": 36477
+      },
+      "test": {
+        "mae": 14812.0,
+        "rmse": 22742.0,
+        "wape": 26.71,
+        "under_pct": 43.59,
+        "over_pct": 56.41,
+        "n": 91500
+      },
+      "rec7_val_wape": 37.94
+    }
+  ]
+}

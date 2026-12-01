@@ -1,0 +1,28 @@
+{
+  "method": "prophet",
+  "target": "out",
+  "target_col": "requested_cash_out",
+  "family": "statistical",
+  "label": "Prophet",
+  "seed": 42,
+  "params": {
+    "daily_seasonality": false,
+    "weekly_seasonality": true,
+    "yearly_seasonality": true,
+    "interval_width": 0.8
+  },
+  "metrics_1step": null,
+  "metrics_recursive7": null,
+  "features": null,
+  "runtime_sec": 2668.5,
+  "notes": "подмножество 12 ATM (унивариантная модель на каждом); ОДИН многошаговый прогноз на весь holdout (~305 дней), НЕ 1-шаг.",
+  "metrics_holdout": {
+    "mae": 61622.0,
+    "rmse": 79948.0,
+    "wape": 62.42,
+    "under_pct": 9.7,
+    "over_pct": 90.3,
+    "n": 3660
+  },
+  "forecast_type": "multistep_holdout"
+}

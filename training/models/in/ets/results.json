@@ -1,0 +1,27 @@
+{
+  "method": "ets",
+  "target": "in",
+  "target_col": "requested_cash_in",
+  "family": "statistical",
+  "label": "ETS (экспоненц. сглаживание)",
+  "seed": 42,
+  "params": {
+    "trend": "add",
+    "seasonal": "add",
+    "seasonal_periods": 7
+  },
+  "metrics_1step": null,
+  "metrics_recursive7": null,
+  "features": null,
+  "runtime_sec": 1.3,
+  "notes": "подмножество 12 ATM (унивариантные модели на каждом); ОДИН многошаговый прогноз на весь holdout (~305 дней), НЕ 1-шаг.",
+  "metrics_holdout": {
+    "mae": 44388.0,
+    "rmse": 59996.0,
+    "wape": 73.69,
+    "under_pct": 98.33,
+    "over_pct": 1.67,
+    "n": 3660
+  },
+  "forecast_type": "multistep_holdout"
+}

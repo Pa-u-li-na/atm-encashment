@@ -1,0 +1,35 @@
+{
+  "method": "sarima",
+  "target": "in",
+  "target_col": "requested_cash_in",
+  "family": "statistical",
+  "label": "SARIMA",
+  "seed": 42,
+  "params": {
+    "order": [
+      1,
+      0,
+      0
+    ],
+    "seasonal_order": [
+      1,
+      0,
+      0,
+      7
+    ]
+  },
+  "metrics_1step": null,
+  "metrics_recursive7": null,
+  "features": null,
+  "runtime_sec": 2.0,
+  "notes": "подмножество 12 ATM (унивариантные модели на каждом); ОДИН многошаговый прогноз на весь holdout (~305 дней), НЕ 1-шаг.",
+  "metrics_holdout": {
+    "mae": 58404.0,
+    "rmse": 73253.0,
+    "wape": 96.96,
+    "under_pct": 99.86,
+    "over_pct": 0.14,
+    "n": 3660
+  },
+  "forecast_type": "multistep_holdout"
+}

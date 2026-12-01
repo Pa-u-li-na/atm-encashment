@@ -1,0 +1,32 @@
+{
+  "method": "hybrid_arima_ml",
+  "target": "in",
+  "target_col": "requested_cash_in",
+  "status": "ok",
+  "family": "hybrid",
+  "label": "Hybrid ARIMA + HGB (остатки)",
+  "metrics_1step": {
+    "mae": 19095.0,
+    "rmse": 28039.0,
+    "wape": 34.43,
+    "under_pct": 44.95,
+    "n": 91500
+  },
+  "metrics_recursive7": {
+    "mae": 22082.0,
+    "rmse": 34589.0,
+    "wape": 38.85,
+    "under_pct": 78.21,
+    "n": 81300
+  },
+  "features": 33,
+  "runtime_sec": 620.1,
+  "notes": "Гибрид: ARIMA(период 7) на истории каждого ATM снимает линейную/сезонную компоненту, HGB доучивает остатки по общим признакам. ARIMA-часть даёт честный 1-шаг (apply, обновление состояния фактами), поэтому метрика сопоставима с 1-шагом ML/бейзлайнов. Рекурсивный 7-дневный прогноз (WAPE7): ARIMA-часть на горизонте идёт многошаговым forecast, HGB рекурсивно доучивает остатки. Стат-часть на train+val, ML-часть на train (остатки по train).",
+  "metrics_1step_val": {
+    "mae": 15069.0,
+    "rmse": 22508.0,
+    "wape": 35.98,
+    "under_pct": 39.3,
+    "n": 36600
+  }
+}

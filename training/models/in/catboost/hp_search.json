@@ -1,0 +1,72 @@
+{
+  "method": "catboost",
+  "target": "in",
+  "metric": "val_wape",
+  "trials": [
+    {
+      "params": {
+        "iterations": 300,
+        "learning_rate": 0.08,
+        "depth": 7
+      },
+      "train": {
+        "mae": 11159.0,
+        "rmse": 16860.0,
+        "wape": 24.56,
+        "under_pct": 43.56,
+        "over_pct": 56.44,
+        "n": 147583
+      },
+      "val": {
+        "mae": 12435.0,
+        "rmse": 17931.0,
+        "wape": 29.77,
+        "under_pct": 28.7,
+        "over_pct": 71.3,
+        "n": 36477
+      },
+      "test": {
+        "mae": 14987.0,
+        "rmse": 23020.0,
+        "wape": 27.02,
+        "under_pct": 44.45,
+        "over_pct": 55.55,
+        "n": 91500
+      },
+      "rec7_val_wape": 38.43
+    },
+    {
+      "params": {
+        "iterations": 400,
+        "learning_rate": 0.05,
+        "depth": 5,
+        "l2_leaf_reg": 5.0
+      },
+      "train": {
+        "mae": 11474.0,
+        "rmse": 17562.0,
+        "wape": 25.25,
+        "under_pct": 43.57,
+        "over_pct": 56.43,
+        "n": 147583
+      },
+      "val": {
+        "mae": 12265.0,
+        "rmse": 17792.0,
+        "wape": 29.36,
+        "under_pct": 30.2,
+        "over_pct": 69.8,
+        "n": 36477
+      },
+      "test": {
+        "mae": 14888.0,
+        "rmse": 22892.0,
+        "wape": 26.84,
+        "under_pct": 47.23,
+        "over_pct": 52.77,
+        "n": 91500
+      },
+      "rec7_val_wape": 37.6
+    }
+  ]
+}

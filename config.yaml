@@ -1,0 +1,32 @@
+# Конфигурация генератора синтетических данных ATM-инкассации
+
+project:
+  name: "ATM-encashment-synthetic-v2"
+  seed: 2026
+  data_dir: "data"
+
+synthetic:
+  n_atms: 300 
+  n_centers: 20 
+  n_locations: 300
+  start_date: "2024-01-01"
+  end_date: "2026-11-01"
+  n_days: 1036            
+  currencies: ["RUB"]
+  denominations: [100, 500, 1000, 2000, 5000]
+  move_fraction: 0.15 
+  outage_share: 0.004   
+  noise: 0.30
+  heavy_tail: 0.30
+  seed_min: 42
+  new_atm_fraction: 0.2
+
+load_rule:
+  history_weeks: 8
+  safety_margin: 0.10
+  outlier_trim: 2
+  min_history_days: 42
+  round_step_rub: 500000
+  denomination_multiple: 100
+
+output:

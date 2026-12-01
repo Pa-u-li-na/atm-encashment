@@ -1,0 +1,26 @@
+{
+  "method": "mlp_torch",
+  "target": "in",
+  "target_col": "requested_cash_in",
+  "status": "ok",
+  "family": "nn",
+  "label": "MLP (torch)",
+  "metrics_1step": {
+    "mae": 15235.0,
+    "rmse": 23023.0,
+    "wape": 27.47,
+    "under_pct": 41.9,
+    "n": 91500
+  },
+  "metrics_recursive7": null,
+  "features": 33,
+  "runtime_sec": 4053.1,
+  "notes": "MLP 2 скрытых слоя, 8 эпох, 1-шаг.",
+  "metrics_1step_val": {
+    "mae": 12442.0,
+    "rmse": 18143.0,
+    "wape": 29.78,
+    "under_pct": 32.16,
+    "n": 36477
+  }
+}

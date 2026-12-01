@@ -1,0 +1,32 @@
+{
+  "method": "lightgbm",
+  "target": "in",
+  "target_col": "requested_cash_in",
+  "status": "needs_library",
+  "family": "ml",
+  "label": "LightGBM",
+  "metrics_1step": {
+    "mae": 15271.0,
+    "rmse": 23110.0,
+    "wape": 27.53,
+    "under_pct": 40.57,
+    "n": 91500
+  },
+  "metrics_recursive7": {
+    "mae": 16027.0,
+    "rmse": 23620.0,
+    "wape": 28.2,
+    "under_pct": 33.56,
+    "n": 81300
+  },
+  "features": 33,
+  "runtime_sec": 2915.5,
+  "notes": "1-шаг + рекурсивный 7-дневный прогноз; признаков: 33 (числовые+категориальные OHE).",
+  "metrics_1step_val": {
+    "mae": 12965.0,
+    "rmse": 18665.0,
+    "wape": 31.03,
+    "under_pct": 27.12,
+    "n": 36477
+  }
+}

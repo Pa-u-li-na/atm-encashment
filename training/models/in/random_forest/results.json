@@ -1,0 +1,32 @@
+{
+  "method": "random_forest",
+  "target": "in",
+  "target_col": "requested_cash_in",
+  "status": "ok",
+  "family": "ml",
+  "label": "Random Forest",
+  "metrics_1step": {
+    "mae": 15151.0,
+    "rmse": 23234.0,
+    "wape": 27.32,
+    "under_pct": 43.16,
+    "n": 91500
+  },
+  "metrics_recursive7": {
+    "mae": 15487.0,
+    "rmse": 23476.0,
+    "wape": 27.25,
+    "under_pct": 38.16,
+    "n": 81300
+  },
+  "features": 33,
+  "runtime_sec": 703.9,
+  "notes": "1-шаг + рекурсивный 7-дневный прогноз; признаков: 33 (числовые+категориальные OHE).",
+  "metrics_1step_val": {
+    "mae": 12587.0,
+    "rmse": 18237.0,
+    "wape": 30.13,
+    "under_pct": 28.68,
+    "n": 36477
+  }
+}

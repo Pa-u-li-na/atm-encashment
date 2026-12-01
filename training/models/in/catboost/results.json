@@ -1,0 +1,41 @@
+{
+  "method": "catboost",
+  "target": "in",
+  "target_col": "requested_cash_in",
+  "family": "ml",
+  "label": "CatBoost",
+  "seed": 42,
+  "params": {
+    "iterations": 400,
+    "learning_rate": 0.05,
+    "depth": 5,
+    "l2_leaf_reg": 5.0
+  },
+  "metrics_1step": {
+    "mae": 14889.0,
+    "rmse": 22892.0,
+    "wape": 26.84,
+    "under_pct": 47.23,
+    "over_pct": 52.77,
+    "n": 91500
+  },
+  "metrics_recursive7": {
+    "mae": 14943.0,
+    "rmse": 22913.0,
+    "wape": 26.29,
+    "under_pct": 42.08,
+    "over_pct": 57.92,
+    "n": 81300
+  },
+  "features": 33,
+  "runtime_sec": 244.7,
+  "notes": "1-шаг + рекурсивный 7-дневный прогноз; признаков: 33 (числовые+категориальные OHE).",
+  "metrics_1step_val": {
+    "mae": 12265.0,
+    "rmse": 17792.0,
+    "wape": 29.36,
+    "under_pct": 30.2,
+    "over_pct": 69.8,
+    "n": 36477
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "method": "hybrid_arima_ml",
+  "target": "out",
+  "metric": "val_wape",
+  "trials": [
+    {
+      "params": {
+        "max_iter": 300,
+        "learning_rate": 0.08,
+        "max_depth": 7,
+        "l2_regularization": 1.0
+      },
+      "train": {
+        "mae": 29618.0,
+        "rmse": 40029.0,
+        "wape": 38.31,
+        "under_pct": 50.29,
+        "over_pct": 49.71,
+        "n": 155860
+      },
+      "val": {
+        "mae": 42147.0,
+        "rmse": 56358.0,
+        "wape": 35.52,
+        "under_pct": 48.22,
+        "over_pct": 51.78,
+        "n": 36600
+      },
+      "test": {
+        "mae": 33011.0,
+        "rmse": 43677.0,
+        "wape": 36.36,
+        "under_pct": 40.57,
+        "over_pct": 59.43,
+        "n": 91500
+      },
+      "rec7_val_wape": 28.53
+    },
+    {
+      "params": {
+        "max_iter": 400,
+        "learning_rate": 0.05,
+        "max_depth": 6,
+        "l2_regularization": 5.0
+      },
+      "train": {
+        "mae": 29525.0,
+        "rmse": 39967.0,
+        "wape": 38.19,
+        "under_pct": 50.47,
+        "over_pct": 49.53,
+        "n": 155860
+      },
+      "val": {
+        "mae": 42267.0,
+        "rmse": 56422.0,
+        "wape": 35.62,
+        "under_pct": 47.48,
+        "over_pct": 52.52,
+        "n": 36600
+      },
+      "test": {
+        "mae": 32580.0,
+        "rmse": 43375.0,
+        "wape": 35.89,
+        "under_pct": 42.9,
+        "over_pct": 57.1,
+        "n": 91500
+      },
+      "rec7_val_wape": 28.52
+    }
+  ]
+}

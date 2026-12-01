@@ -1,0 +1,19 @@
+# ==== Python ====
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# ==== Сгенерированные данные (пересоздаются `python generate.py`) ====
+data/
+
+# ==== Артефакты AutoML ====
+training/_automl_ag/
+
+# ==== Логи и временное ====
+*.log
+.DS_Store
+
+# ==== Локальные конфиги с секретами ====
+.env
+*.env

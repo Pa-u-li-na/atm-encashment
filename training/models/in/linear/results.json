@@ -1,0 +1,26 @@
+{
+  "method": "linear",
+  "target": "in",
+  "target_col": "requested_cash_in",
+  "status": "ok",
+  "family": "ml",
+  "label": "Linear Ridge",
+  "metrics_1step": {
+    "mae": 33679.0,
+    "rmse": 496484.0,
+    "wape": 60.72,
+    "under_pct": 50.23,
+    "n": 91500
+  },
+  "metrics_recursive7": null,
+  "features": 33,
+  "runtime_sec": 6.2,
+  "notes": "1-шаг + рекурсивный 7-дневный прогноз; признаков: 33 (числовые+категориальные OHE).",
+  "metrics_1step_val": {
+    "mae": 17384.0,
+    "rmse": 97180.0,
+    "wape": 41.61,
+    "under_pct": 33.99,
+    "n": 36477
+  }
+}

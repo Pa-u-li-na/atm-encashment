@@ -1,0 +1,31 @@
+{
+  "method": "naive_1",
+  "target": "in",
+  "target_col": "requested_cash_in",
+  "family": "baseline",
+  "label": "Naive (вчера)",
+  "seed": 42,
+  "params": {
+    "k": 1
+  },
+  "metrics_1step": {
+    "mae": 19864.0,
+    "rmse": 30459.0,
+    "wape": 35.81,
+    "under_pct": 50.35,
+    "over_pct": 49.4,
+    "n": 91500
+  },
+  "metrics_recursive7": null,
+  "features": null,
+  "runtime_sec": 0.6,
+  "notes": "1-шаг: прогноз = значение 1 день(-ей) назад.",
+  "metrics_1step_val": {
+    "mae": 14983.0,
+    "rmse": 23348.0,
+    "wape": 35.78,
+    "under_pct": 49.56,
+    "over_pct": 50.09,
+    "n": 36600
+  }
+}

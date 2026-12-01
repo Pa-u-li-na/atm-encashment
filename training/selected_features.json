@@ -1,0 +1,15 @@
+{
+  "out": {
+    "target": "requested_cash_out",
+    "excluded": [
+      "public_access"
+    ]
+  },
+  "in": {
+    "target": "requested_cash_in",
+    "excluded": []
+  },
+  "_shared_excluded_for_training": [
+    "public_access"
+  ]
+}

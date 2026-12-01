@@ -1,0 +1,38 @@
+{
+  "method": "naive_7",
+  "target": "in",
+  "target_col": "requested_cash_in",
+  "family": "baseline",
+  "label": "Naive сезонный (7 дн)",
+  "seed": 42,
+  "params": {
+    "k": 7
+  },
+  "metrics_1step": {
+    "mae": 19511.0,
+    "rmse": 29891.0,
+    "wape": 35.18,
+    "under_pct": 52.33,
+    "over_pct": 47.43,
+    "n": 91500
+  },
+  "metrics_recursive7": {
+    "mae": 19511.0,
+    "rmse": 29891.0,
+    "wape": 35.18,
+    "under_pct": 52.33,
+    "over_pct": 47.43,
+    "n": 91500
+  },
+  "features": null,
+  "runtime_sec": 0.7,
+  "notes": "7-дневный (сезонный) бейзлайн: прогноз = неделя назад.",
+  "metrics_1step_val": {
+    "mae": 15391.0,
+    "rmse": 23861.0,
+    "wape": 36.75,
+    "under_pct": 45.48,
+    "over_pct": 54.17,
+    "n": 36598
+  }
+}

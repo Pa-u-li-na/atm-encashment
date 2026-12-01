@@ -1,0 +1,32 @@
+{
+  "method": "hist_gradient_boosting",
+  "target": "in",
+  "target_col": "requested_cash_in",
+  "status": "ok",
+  "family": "ml",
+  "label": "HistGradientBoosting",
+  "metrics_1step": {
+    "mae": 14747.0,
+    "rmse": 22769.0,
+    "wape": 26.59,
+    "under_pct": 44.35,
+    "n": 91500
+  },
+  "metrics_recursive7": {
+    "mae": 15138.0,
+    "rmse": 23042.0,
+    "wape": 26.63,
+    "under_pct": 38.53,
+    "n": 81300
+  },
+  "features": 33,
+  "runtime_sec": 2309.5,
+  "notes": "1-шаг + рекурсивный 7-дневный прогноз; признаков: 33 (числовые+категориальные OHE).",
+  "metrics_1step_val": {
+    "mae": 12390.0,
+    "rmse": 18013.0,
+    "wape": 29.66,
+    "under_pct": 29.05,
+    "n": 36477
+  }
+}
