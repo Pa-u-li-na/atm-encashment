@@ -1,19 +1,32 @@
-# ==== Python ====
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
+*.egg-info/
 .ipynb_checkpoints/
 
-# ==== Сгенерированные данные (пересоздаются `python generate.py`) ====
+# Виртуальное окружение (никогда не в git)
+.venv/
+venv/
+env/
+
+# Данные (генерируются / слишком тяжёлые)
 data/
 
-# ==== Артефакты AutoML ====
+# Артефакты обучения
+training/splits/
 training/_automl_ag/
 
-# ==== Логи и временное ====
+# Логи и временные файлы
 *.log
 .DS_Store
+__MACOSX/
+Thumbs.db
 
-# ==== Локальные конфиги с секретами ====
+# Секреты и локальные настройки
 .env
 *.env
+
+# IDE (по желанию)
+.vscode/
+.idea/
